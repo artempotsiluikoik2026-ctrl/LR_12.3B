@@ -1,4 +1,6 @@
-﻿#include <iostream>
+﻿//ЛР 12.3 B
+
+#include <iostream>
 #include "Students.h"
 
 using namespace std;
